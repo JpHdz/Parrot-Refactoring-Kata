@@ -69,4 +69,16 @@ class ParrotTest {
         Parrot parrot = new NorwegianBlueParrot(0, false);
         assertEquals("...", parrot.getCry());
     }
+
+    @Test
+    void getSpeedOfDeadParrot() {
+        Parrot parrot = new DeadParrot();
+        assertEquals(0.0, parrot.getSpeed(), 0.0);
+    }
+
+    @Test
+    void getCryOfDeadParrot() {
+        Parrot parrot = new DeadParrot();
+        assertEquals("...", parrot.getCry());
+    }
 }
